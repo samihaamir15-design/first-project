@@ -1,2 +1,29 @@
-# first-project
-A collection of C++ programs and practice exercises covering core programming fundamentals, conditional logic, and problem-solving.
+Switch Calculator (C++)
+
+Project Overview
+
+This is a beginner-level C++ console calculator that performs basic arithmetic operations using a switch statement.
+
+Features
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- User input for selecting operations
+
+Programming Concepts Used
+
+- Variables and data types
+- Input and output statements
+- Switch-case statements
+- Arithmetic operators
+- Conditional logic
+
+Language
+
+C++
+
+Purpose
+
+This project was developed to practice switch statements and understand how menu-based arithmetic operations work in C++.

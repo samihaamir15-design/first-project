@@ -1,10 +1,10 @@
 Switch Calculator (C++)
 
-Project Overview
+##Project Overview
 
 This is a beginner-level C++ console calculator that performs basic arithmetic operations using a switch statement.
 
-Features
+##Features
 
 - Addition
 - Subtraction
@@ -12,7 +12,7 @@ Features
 - Division
 - User input for selecting operations
 
-Programming Concepts Used
+##Programming Concepts Used
 
 - Variables and data types
 - Input and output statements
@@ -20,10 +20,10 @@ Programming Concepts Used
 - Arithmetic operators
 - Conditional logic
 
-Language
+##Language
 
 C++
 
-Purpose
+##Purpose
 
 This project was developed to practice switch statements and understand how menu-based arithmetic operations work in C++.

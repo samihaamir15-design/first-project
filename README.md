@@ -27,3 +27,7 @@ C++
 ##Purpose
 
 This project was developed to practice switch statements and understand how menu-based arithmetic operations work in C++.
+##sample output 
+Enter two numbers : 8  2
+Enter operation: 1
+10
